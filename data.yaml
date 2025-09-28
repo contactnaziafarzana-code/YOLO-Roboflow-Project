@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 5
+names: ['full_pant', 'full_sleeve', 'full_sleeve full_pant', 'half_sleeve', 'half_sleeve full_pant']
+
+roboflow:
+  workspace: segmentation-ytff7
+  project: clothing-segmentation-ua5oi
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/segmentation-ytff7/clothing-segmentation-ua5oi/dataset/1
